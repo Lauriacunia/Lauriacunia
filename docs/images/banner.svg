@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Laura</title>
+  <desc id="desc">AI-assisted development and agent orchestration. On a dark grid, one orchestrator sends work to three agents, and it all ends in a human check.</desc>
+  <style>
+    text { font-family: Inter, "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; font-weight: 800; }
+    .flow { stroke-dasharray: 16 344; animation: flow 4s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 360; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; stroke: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#555" stroke-width="3"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff"/></linearGradient>
+    <mask id="soft"><rect width="1200" height="480" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="480" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="480" fill="#1f1f1f"/>
+    <g fill="#2d2d2d">
+      <path d="M660 0h60v60h-60zM720 60h60v60h-60zM1080 0h60v60h-60zM1140 60h60v60h-60zM1020 420h60v60h-60zM1140 360h60v60h-60zM720 360h60v60h-60zM240 420h60v60h-60z"/>
+    </g>
+    <rect width="1200" height="480" fill="url(#grid)" mask="url(#soft)"/>
+    <path d="M660 420h60v60h-60z" fill="#6c63ff"/>
+    <path d="M1080 420h60v60h-60z" fill="#ff4d4a"/>
+
+    <text x="56" y="188" font-size="100" letter-spacing="-3" fill="#fff">Hi, I’m Laura</text>
+    <rect x="60" y="240" width="600" height="120" fill="#f5d000"/>
+    <g font-size="42" fill="#1f1f1f">
+      <text x="84" y="290">AI-assisted development</text>
+      <text x="84" y="340">&amp; agent orchestration</text>
+    </g>
+
+    <g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#f5d000">
+        <path d="M780 240H840V120H960H1080V240H1140"/>
+        <path d="M780 240H1140"/>
+        <path d="M780 240H840V360H960H1080V240"/>
+      </g>
+      <g stroke="#fff" stroke-width="7">
+        <path class="flow" pathLength="360" d="M780 240H840V120H1080V240H1140"/>
+        <path class="flow" pathLength="360" d="M780 240H1140"/>
+        <path class="flow" pathLength="360" d="M780 240H840V360H1080V240H1140"/>
+      </g>
+    </g>
+
+    <g stroke="#1f1f1f" stroke-width="6">
+      <rect x="738" y="198" width="84" height="84" rx="20" fill="#f5d000"/>
+      <rect x="918" y="78" width="84" height="84" rx="20" fill="#6c63ff"/>
+      <rect x="918" y="198" width="84" height="84" rx="20" fill="#ff4d4a"/>
+      <rect x="918" y="318" width="84" height="84" rx="20" fill="#fff"/>
+      <circle cx="1140" cy="240" r="42" fill="#f5d000"/>
+    </g>
+    <path d="M780 214Q784 236 806 240Q784 244 780 266Q776 244 754 240Q776 236 780 214Z" fill="#1f1f1f"/>
+    <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M946 106L932 120L946 134M974 106L988 120L974 134M965 102L955 138" stroke="#fff"/>
+      <path d="M966 216L944 244H960L954 264L976 236H960Z" fill="#fff" stroke="#fff" stroke-width="3"/>
+      <path d="M968 368L980 380M971 356a15 15 0 1 1-30 0a15 15 0 1 1 30 0" stroke="#1f1f1f"/>
+      <path d="M1122 241L1135 254L1159 228" stroke="#1f1f1f" stroke-width="8"/>
+    </g>
+  </g>
+</svg>
